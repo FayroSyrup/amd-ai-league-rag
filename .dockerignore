@@ -1,0 +1,13 @@
+.git
+.venv
+.pytest_cache
+__pycache__
+*.pyc
+.env
+models
+index
+output
+sample-data
+tests
+selfcheck.py
+*.zip

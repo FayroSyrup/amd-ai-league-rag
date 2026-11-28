@@ -1,0 +1,6 @@
+# Local parser and unit-test dependencies only. No torch/Transformers on Windows.
+pytest>=8.3,<10
+PyMuPDF>=1.26.5,<2
+python-docx>=1.2,<2
+openpyxl>=3.1.5,<4
+Pillow>=10.4,<13
